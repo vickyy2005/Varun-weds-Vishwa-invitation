@@ -68,6 +68,12 @@ function slide(direction){
 $('#prev').onclick=()=>slide(-1);$('#next').onclick=()=>slide(1);
 new ResizeObserver(()=>{if(sliding)finishSlide(position);else{track.style.transform=`translate3d(${galleryX()}px,0,0)`;updateGallery()}}).observe($('.gallery'));
 $('#close-photo').onclick=()=>$('#lightbox').close();$('#lightbox').onclick=e=>{if(e.target===$('#lightbox'))$('#lightbox').close()};gallery();
+const familyDialog=$('#family-dialog'),viewFamilyBtn=$('#view-family-card'),closeFamilyBtn=$('#close-family');
+if(viewFamilyBtn&&familyDialog){
+  viewFamilyBtn.onclick=()=>familyDialog.showModal();
+  if(closeFamilyBtn)closeFamilyBtn.onclick=()=>familyDialog.close();
+  familyDialog.onclick=e=>{if(e.target===familyDialog)familyDialog.close()};
+}
 
 // Illuminated February 2027 keepsake calendar with interactive wedding-day seal & .ics export.
 function buildDateKeepsake() {
