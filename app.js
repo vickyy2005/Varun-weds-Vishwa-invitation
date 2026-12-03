@@ -183,21 +183,18 @@ const guest=$('#guests'),noteInput=$('#rsvp-note');
 $('#minus').onclick=()=>guest.value=Math.max(1,Number(guest.value||1)-1);
 $('#plus').onclick=()=>guest.value=Math.min(20,Number(guest.value||1)+1);
 const sideInputs=[...document.querySelectorAll('[name=side]')];
-const eventInputs=[...document.querySelectorAll('[name=events]')];
 const sendButtons=[...document.querySelectorAll('.rsvp-send')];
 function syncSideHighlight(){
   const selected=(sideInputs.find(x=>x.checked)?.value)||'groom';
   sendButtons.forEach(btn=>btn.classList.toggle('is-primary',btn.dataset.target===selected));
 }
 sideInputs.forEach(r=>r.onchange=syncSideHighlight);
-eventInputs.forEach(c=>c.onchange=()=>{if(c.id==='unable'&&c.checked)eventInputs.filter(x=>x!==c).forEach(x=>x.checked=false);else if(c.checked)$('#unable').checked=false});
 function fillRsvp(){
   const r=store.get('vintage-rsvp');
   if(!r)return;
   if(r.name)$('#name').value=r.name;
   if(r.guests)guest.value=r.guests;
   if(r.side){const match=sideInputs.find(s=>s.value===r.side);if(match)match.checked=true}
-  if(Array.isArray(r.events))eventInputs.forEach(c=>c.checked=r.events.includes(c.value));
   if(r.note&&noteInput)noteInput.value=r.note;
   $('#rsvp-status').textContent='Your previous response is shown above.';
 }
@@ -205,32 +202,25 @@ fillRsvp();syncSideHighlight();
 $('#rsvp-form').onsubmit=e=>{
   e.preventDefault();
   const name=$('#name').value.trim();
-  const events=eventInputs.filter(x=>x.checked).map(x=>x.value);
-  if(!name||!events.length){
-    $('#rsvp-status').textContent='Please enter your name and select at least one event (or "Unable to attend").';
+  if(!name){
+    $('#rsvp-status').textContent='Please enter your full name.';
     return;
   }
   const count=Number(guest.value);
   if(!Number.isInteger(count)||count<1||count>20)return;
   const sideKey=(e.submitter&&e.submitter.dataset.target)||(sideInputs.find(x=>x.checked)?.value)||'groom';
   const note=noteInput?noteInput.value.trim():'';
-  try{store.set('vintage-rsvp',{name,guests:count,side:sideKey,events,note})}catch{}
-  const attending=!events.includes('Unable to attend');
+  try{store.set('vintage-rsvp',{name,guests:count,side:sideKey,note})}catch{}
   const guestSide=(sideInputs.find(x=>x.checked)?.value)||sideKey;
   const lines=[
     'Wedding RSVP — Varun & Vishwa',
     '',
     'Guest name: '+name,
     'Family side: '+RSVP_NUMBERS[guestSide].label,
-    'Attendance: '+(attending?'Attending':'Unable to attend'),
-    'Number of guests: '+(attending?count:0)
+    'Number of guests: '+count
   ];
-  if(attending){
-    lines.push('','Events attending:');
-    events.forEach(title=>lines.push('• '+title));
-    const venue=$('#venue');
-    if(venue)lines.push('','Venue: '+venue.querySelector('h4').textContent.trim()+', '+venue.querySelector('address').textContent.trim().replace(/\s+/g,' '));
-  }
+  const venue=$('#venue');
+  if(venue)lines.push('Venue: '+venue.querySelector('h4').textContent.trim()+', '+venue.querySelector('address').textContent.trim().replace(/\s+/g,' '));
   if(note)lines.push('','Note: '+note);
   const encoded=encodeURIComponent(lines.join('\n'));
   const groomUrl=`https://wa.me/${RSVP_NUMBERS.groom.phone}?text=${encoded}`;
