@@ -1,0 +1,221 @@
+/* Blue heirloom edition. Original event film designs and opening films stay intact. */
+:root{--paper:#e8f2fa;--ink:#203d58;--wine:#204e78;--olive:#47718d;--gold:#c7b48a;--line:#9fb9ce}
+body{background:#102c47;color:var(--ink)}
+body:after{opacity:.035}
+main{background:linear-gradient(180deg,#edf6fc 0%,#e4f0f9 20%,#c2dced 37%,#91b5d0 50%,#446c90 68%,#264966 82%,#102c47 100%)}
+.section.moments,.section.invitation,.section.reveal,.section.countdown,.section.celebrations,.section.families,.section.wishes{background:transparent}
+.section{scroll-margin-top:100px}
+.section h2,.invitation .couple h3{color:#183e63;text-shadow:none}
+.section h2{font-family:'Pinyon Script',cursive;font-weight:400;letter-spacing:0;line-height:1.12;font-size:clamp(48px,6.5vw,78px)}
+.section .eyebrow,.section .section-heading p,.invitation p,.invitation em{color:#315671}
+.heading-ornament{width:min(480px,88%);height:auto;aspect-ratio:3/1;object-fit:contain;margin:0 auto 22px;mix-blend-mode:normal;filter:drop-shadow(0 4px 5px #173c5610)}
+.invitation .couple i{color:#68869b}.invitation .couple>div>span{color:#2b4d6b}
+.gallery .photo[data-photo]{background:linear-gradient(120deg,#f1f8fc,#c5ddea);border-color:#9dbbd0;color:#264d6d}
+.gallery .photo[data-photo] img{border:5px solid #f4f8fc;outline:1px solid #96b5cc;box-shadow:0 10px 28px #244d6e26;filter:none;border-radius:3px}
+.gallery .photo span{color:#264d6d}.gallery-controls{color:#244e73}
+.gallery-controls button{background:#eaf4fcaa;border:1px solid #91adc5;border-radius:50%;width:48px;height:48px;display:grid;place-items:center;box-shadow:0 4px 14px #234c6e12}
+.gallery-controls button img{filter:grayscale(1) sepia(.35) hue-rotate(160deg) saturate(2)}
+.hidden-date{background:none}.hidden-date:before{display:block;background:linear-gradient(120deg,#edf7fe,#b9d5e8);mask:url('assets/blue-scratch-card.png') center/100% 100% no-repeat;-webkit-mask:url('assets/blue-scratch-card.png') center/100% 100% no-repeat}
+.hidden-date strong{color:#173e63}.hidden-date>span{color:#365c77}.hidden-date em{color:#234f76}
+.reveal #reveal-button,.reveal .scratch-hint{color:#214e74}
+#scratch{filter:drop-shadow(0 8px 12px #1236572b)}
+.countdown>p,.countdown>.eyebrow{color:#294d68}
+.clock-shell:before{border-color:#b6a779;background:#e6f1fa38}.clock-shell:after{border-color:#edf5fb99}
+.clock-floral{object-fit:contain;mix-blend-mode:normal;filter:none}
+.flip-digit{background:#173855;box-shadow:0 3px 0 #102e49,0 4px 0 #bba77d,0 8px 15px #183e5a30}
+.flip-leaf{background:linear-gradient(120deg,#315f85,#173d60);color:#f4f2e9;border-color:#b6cbd333}
+.bottom-static,.bottom-moving{background:linear-gradient(120deg,#285577,#153854)}
+.flip-digit:before,.flip-digit:after{background:linear-gradient(90deg,#a59a79,#e6d7ae,#b1a585);border-color:#8a856e}
+.clock .clock-label{color:#254d6b}.top-static,.top-moving{border-bottom-color:#102b45}.bottom-static,.bottom-moving{border-top-color:#90b7d044}
+.celebrations>.section-heading h2,.families h2{color:#f5f6ef}.celebrations>.section-heading p,.celebrations>.section-heading .eyebrow,.families p{color:#edf5fa}
+.venue-card{background:linear-gradient(135deg,#e6f1fa,#c6dced);color:#244764;border-color:#adc4d4;box-shadow:0 18px 40px #102c4726}
+.venue-card:before{border-color:#7f9fb866}.venue-card .eyebrow{color:#385c79}.venue-card h3,.venue-card h4{color:#1a4365}
+.button,.postal-ticket .button{background:#204f76;color:#f1f5f8;border:1px solid #7095b4;border-radius:30px;box-shadow:0 4px 12px #173c5b12}
+.button:hover,.postal-ticket .button:hover{background:#143954}
+.families{padding-bottom:75px}.family-dedication{color:#e8f1f8}
+.wishes{padding-top:25px;padding-bottom:70px}
+.wish-ticket.postal-ticket{background:linear-gradient(135deg,#edf6fc,#d4e5f2);border:1px solid #a4c0d4;box-shadow:0 22px 55px #081f3630;filter:none;color:#274d6c}
+.wish-ticket.postal-ticket:before{border-color:#90afc655}
+.wish-ticket .ticket-heading{background:#c4daea;border-color:#8eacc4;color:#214f76}
+.wishes .ticket-heading h2{font-family:'Pinyon Script',cursive;color:#1d476c;font-size:44px;line-height:1.1}
+.wish-ticket .ticket-heading>span,.postal-ticket label,.postal-ticket .form-note,.wish-bottom #char-count{color:#3b607b}
+.postal-ticket input:not([type=checkbox]),.postal-ticket textarea{color:#1e425e;background:transparent;border-color:#86a9c2}
+.postal-ticket input::placeholder,.postal-ticket textarea::placeholder{color:#627f95}
+.postal-ticket #wish-message{background:repeating-linear-gradient(to bottom,transparent 0px,transparent 29px,#7396af55 30px,transparent 31px,transparent 36px);background-attachment:local}
+.postal-ticket #wish-status{color:#245476}
+.wish-stack:before{background:#91afc6;border-color:#c0d5e4}.wish-stack:after{background:#b3cbdc;border-color:#d0dfeb}
+#saved-wishes .guest-wish{background:linear-gradient(130deg,#f0f7fc,#d1e3f0);border-color:#adc8db;box-shadow:0 12px 30px #0a233529}
+#saved-wishes .guest-wish p{color:#254960}#saved-wishes .guest-wish cite,.guest-wish .wish-flower{color:#285b80}
+.wish-navigation,.wish-navigation button,.wishes-empty{color:#e1edf7}.wish-navigation button{border:1px solid #9abbd066;border-radius:50%;background:#c0dbef12}
+.wish-navigation button:focus-visible{outline-color:#d3e6f4}
+footer{background:transparent;color:#eaf2f7;padding:80px 20px 45px}footer:before,footer:after{display:none}footer h2,footer h3{color:#f3f3ea}footer .eyebrow,footer p{color:#d9e7f1}
+footer>.heading-ornament{margin-bottom:38px;width:min(430px,90%)}
+footer .studio-credit{display:flex;flex-direction:column;align-items:center;gap:28px;max-width:850px;width:100%;margin:65px auto 35px;padding:45px 12px 25px;border-top:1px solid #b5cbd42e;background:transparent}
+footer .studio-credit .crafted-credit{font-family:'EB Garamond',Georgia,serif;text-transform:uppercase;letter-spacing:4px;font-size:clamp(14px,2vw,23px);line-height:2;max-width:none;margin:0;color:#bdcddb;text-wrap:balance}
+.crafted-credit a{font-weight:600;color:#f2eee0;border-bottom:1px solid currentColor;padding-bottom:4px;margin-left:8px}
+footer .studio-links{display:flex;justify-content:center;gap:25px}
+footer .studio-links a{display:grid;place-items:center;width:64px;height:64px;padding:14px;border:1px solid #a7c3d377;border-radius:50%;background:#bdd8ec0a;color:#d7e8f5;transition:background .2s,transform .2s}
+footer .studio-links a:hover{background:#bdd8ec22;transform:translateY(-3px)}footer .studio-links svg{width:32px;height:32px}
+footer .studio-credit small{font-size:13px;color:#a9c1d3}footer>.text-link{color:#c7dce9}
+#music{background:#e8f2faf2;color:#214e73;border-color:#8faec6;box-shadow:0 6px 20px #102e4925}
+.falling-petal,.petal-burst .falling-petal{background:radial-gradient(ellipse at 30% 25%,#dceaf6,#88b0d0 55%,#436e94)}.falling-petal:nth-child(3n){background:radial-gradient(ellipse at 30% 25%,#fff9e9,#e1d9bc 70%,#bcad88)}
+#home .hero.film-hero{background:linear-gradient(#c3e1f6,#edf6fc)}
+#home .hero.film-hero:after{background:linear-gradient(transparent,#edf6fc)}
+@media(max-width:600px){.section h2{font-size:clamp(44px,11vw,60px)}.heading-ornament{width:92%;height:auto;aspect-ratio:3/1;margin-bottom:20px}.families{padding-bottom:50px}.wishes{padding-bottom:50px}.wishes .ticket-heading h2{font-size:37px}.ticket-heading{min-height:86px}footer{padding-top:60px}footer .studio-credit .crafted-credit{font-size:15px;letter-spacing:2px;line-height:2.1}.crafted-credit a{display:inline-block;margin-left:4px}footer .studio-links a{width:56px;height:56px;padding:12px}footer .studio-links svg{width:29px;height:29px}.gallery-controls button{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){footer .studio-links a{transition:none}}
+
+/* Section-specific ornaments and seamless hero hand-off, November refinement. */
+html{scroll-padding-top:24px}.section{scroll-margin-top:24px}
+#home .hero.film-hero{background:linear-gradient(#c3e1f6,#dfeefa);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.97) 74%,rgba(0,0,0,.7) 84%,rgba(0,0,0,.25) 93%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.97) 74%,rgba(0,0,0,.7) 84%,rgba(0,0,0,.25) 93%,transparent 100%)}
+#home .hero.film-hero:after{display:none}
+.heading-ornament{width:min(430px,86%);aspect-ratio:3/1;height:auto;margin-bottom:24px}
+.countdown>.heading-ornament{margin-bottom:24px}
+.clock-shell{margin-top:45px;margin-bottom:35px;padding-top:45px;padding-bottom:45px}
+.gallery-controls{gap:25px;margin-top:32px}
+.gallery-controls button,.gallery-controls button:hover,.gallery-controls button:disabled{width:56px;height:56px;padding:0;flex:0 0 56px;border:0;background:none;box-shadow:none;opacity:1;outline-offset:4px}
+.gallery-controls button img{display:block;width:56px;height:56px;max-width:none;object-fit:contain;filter:none;transition:transform .18s ease}
+.gallery-controls #prev img{transform:scaleX(-1)}.gallery-controls #next img{transform:none}
+.gallery-controls #prev:hover img{transform:scaleX(-1) scale(1.06)}.gallery-controls #next:hover img{transform:scale(1.06)}
+.gallery-controls button:disabled{cursor:wait}.gallery-controls #photo-count{font-size:10px;letter-spacing:2.5px;min-width:70px}
+footer>.heading-ornament{width:135px;max-width:36%;margin-bottom:24px}
+footer .studio-credit{max-width:440px;margin:38px auto 22px;padding:25px 8px 12px;gap:16px}
+footer .studio-credit .crafted-credit{font-size:12px;letter-spacing:2px;line-height:1.8}
+footer .studio-links{gap:16px}footer .studio-links a{width:38px;height:38px;padding:8px}footer .studio-links svg{width:20px;height:20px}
+footer .studio-credit small{font-size:10px}
+@media(max-width:600px){.heading-ornament{width:90%;height:auto;aspect-ratio:3/1;margin-bottom:22px}.clock-shell{margin-top:30px;margin-bottom:28px;padding:34px 14px 32px}.gallery-controls button,.gallery-controls button:hover,.gallery-controls button:disabled{width:52px;height:52px;flex-basis:52px}.gallery-controls button img{width:52px;height:52px}footer>.heading-ornament{width:120px;margin-bottom:22px}footer .studio-credit .crafted-credit{font-size:11px;letter-spacing:1.4px}footer .studio-links a{width:36px;height:36px;padding:8px}footer .studio-links svg{width:19px;height:19px}}
+
+/* The opening artwork carries the tap prompt. Use a small focus label for keyboard entry. */
+#gate #begin.gate-tap:focus, #gate #begin.gate-tap:focus-visible,
+#gate #begin.gate-tap:active {outline:none;box-shadow:none;background:transparent}
+#begin .begin-label {display:none}
+#gate.needs-label #begin .begin-label, #begin:focus-visible .begin-label {
+  display:block;padding:.5em 1em;border-radius:2em;background:#e9f3fa;color:#273c51;
+  font:600 16px Georgia,serif;letter-spacing:.12em;text-transform:uppercase
+}
+#opening-film, #hero-film {pointer-events:none}
+#opening-film::-webkit-media-controls, #hero-film::-webkit-media-controls,
+#opening-film::-webkit-media-controls-start-playback-button,
+#hero-film::-webkit-media-controls-start-playback-button {display:none!important;-webkit-appearance:none}
+.film-stage {position:relative}
+#film-scroll {
+  position:absolute;z-index:3;left:50%;bottom:max(1rem,env(safe-area-inset-bottom));
+  transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;
+  padding:7px 15px;color:#672237;opacity:0;visibility:hidden;pointer-events:none;
+  font:500 clamp(15px,1.7vw,23px)/1.2 'Bodoni Moda',Georgia,serif;
+  text-transform:uppercase;letter-spacing:.26em;text-decoration:none;transition:opacity .45s ease
+}
+#film-scroll.visible {opacity:1;visibility:visible;pointer-events:auto}
+#film-scroll span {padding-left:.26em}
+#film-scroll b {display:grid;justify-items:center;margin-top:.38em}
+#film-scroll i {display:block;width:.84em;height:.84em;border:solid currentColor;border-width:0 .13em .13em 0;transform:rotate(45deg)}
+#film-scroll i+i {margin-top:-.28em}
+@media(prefers-reduced-motion:reduce){#film-scroll{transition:none}}
+#music .music-note{font-style:normal}#music .music-muted{vertical-align:-.13em}
+/* Frame Varun & Vishwa portrait photos so heads and faces stay centered in the square Polaroids. */
+.gallery .photo[data-photo="0"] img{object-position:center 15%}
+.gallery .photo[data-photo="1"] img{object-position:center 25%}
+.gallery .photo[data-photo="2"] img{object-position:center 38%}
+.gallery .photo[data-photo="3"] img{object-position:center 35%}
+.gallery .photo[data-photo="5"] img{object-position:center 22%}
+.gallery .photo[data-photo="6"] img{object-position:center 35%}
+.gallery .photo[data-photo="8"] img{object-position:center top}
+/* Invitation section typography: Great Vibes script paired with Cormorant Garamond. */
+#invitation{font-family:'Cormorant Garamond',Georgia,serif}
+#invitation .eyebrow{font-family:'Cormorant Garamond',Georgia,serif;font-size:12px;font-weight:600;letter-spacing:3.2px}
+#invitation h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(50px,6.8vw,82px);line-height:1.18;letter-spacing:0}
+#invitation p{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(20px,2.3vw,24px);font-weight:500;line-height:1.65}
+#invitation em{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(21px,2.4vw,25px)}
+#invitation .couple h3{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(64px,7.2vw,90px);line-height:1.14;letter-spacing:0}
+#invitation .couple>i{font-family:'Great Vibes',cursive;font-style:normal;font-weight:400;font-size:clamp(38px,4vw,48px);line-height:1.1;margin:2px 0}
+#invitation .couple>div>span{display:block;max-width:36ch;margin:8px auto 0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(17px,2vw,21px);letter-spacing:.02em;line-height:1.5;text-transform:none}
+/* Illuminated February 2027 Date Keepsake (replaces scratch card). */
+.date-keepsake{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:28px;max-width:780px;min-height:395px;margin:40px auto 12px;padding:46px 68px;background:url('assets/blue-scratch-card.png') center/100% 100% no-repeat;filter:drop-shadow(0 16px 28px #0d2b4838);color:#f7eed9;text-align:center;box-sizing:border-box}
+.date-keepsake.is-celebrating{animation:keepsakeGlow .9s ease}
+@keyframes keepsakeGlow{0%{filter:drop-shadow(0 16px 28px #0d2b4838) brightness(1)}40%{filter:drop-shadow(0 18px 34px #d7b98880) brightness(1.08)}100%{filter:drop-shadow(0 16px 28px #0d2b4838) brightness(1)}}
+.keepsake-calendar{max-width:268px;width:100%;margin:0 auto}
+.cal-month{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;font-weight:600;letter-spacing:3.2px;text-transform:uppercase;color:#e8d09e;margin-bottom:14px}
+.cal-weekdays,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px 4px;align-items:center;justify-items:center}
+.cal-weekdays{font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:1.4px;color:#9fc0db;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid #d7b98838}
+.cal-day,.cal-pad{display:grid;place-items:center;width:30px;height:30px;font-family:'Cormorant Garamond',Georgia,serif;font-size:16px;font-weight:500;color:#d9e8f5}
+.cal-day.is-wedding-day{position:relative;border:1.5px solid #e7ca91;border-radius:50%;background:radial-gradient(circle,#e7ca9138,#e7ca9110);color:#fff6df;font-weight:600;font-size:17px;padding:0;box-shadow:0 0 0 4px #e7ca911f,0 0 16px #e7ca9155;animation:dateRingPulse 2.6s ease-in-out infinite;transition:transform .2s ease}
+.cal-day.is-wedding-day:hover{transform:scale(1.12)}
+.cal-day.is-wedding-day:focus-visible{outline:2px solid #fff3d6;outline-offset:3px}
+@keyframes dateRingPulse{0%,100%{box-shadow:0 0 0 3px #e7ca911c,0 0 12px #e7ca9144}50%{box-shadow:0 0 0 6px #e7ca912e,0 0 22px #e7ca9180}}
+.keepsake-divider{width:1px;height:210px;background:linear-gradient(to bottom,transparent,#d7b98880,transparent)}
+.keepsake-detail{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.keepsake-day{font-family:'DM Sans',sans-serif;font-size:10px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#c7dbf0}
+.keepsake-date-hero{display:flex;flex-direction:column;align-items:center;line-height:1}
+.keepsake-num{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:clamp(54px,6vw,74px);line-height:.95;color:#f9ecd1;text-shadow:0 2px 14px #06182955}
+.keepsake-month{font-family:'Great Vibes',cursive;font-size:clamp(34px,4vw,44px);line-height:1.15;color:#e7ca91;margin-top:4px}
+.keepsake-note{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:18px;color:#d6e6f4;margin:2px 0 8px}
+.keepsake-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border:1px solid #d7b98899;border-radius:999px;background:#e7ca9118;color:#f8edd4;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:500;letter-spacing:1.8px;text-transform:uppercase;transition:background .2s,border-color .2s,transform .2s}
+.keepsake-btn:hover{background:#e7ca9133;border-color:#e7ca91;transform:translateY(-1px)}
+.keepsake-btn:focus-visible{outline:2px solid #fff3d6;outline-offset:3px}
+@media(max-width:720px){
+  .date-keepsake{grid-template-columns:1fr;gap:22px;min-height:0;padding:34px 24px;border-radius:14px;background:radial-gradient(ellipse at 50% 28%,#245785,#133658 65%,#0d2742);border:1px solid #c9ac78;outline:1px solid #c9ac7855;outline-offset:-9px;filter:none;box-shadow:0 18px 36px #0c264038}
+  .keepsake-divider{width:140px;height:1px;margin:0 auto;background:linear-gradient(to right,transparent,#d7b98880,transparent)}
+  .keepsake-calendar{max-width:250px}
+}
+@media(prefers-reduced-motion:reduce){.cal-day.is-wedding-day,.date-keepsake.is-celebrating{animation:none}}
+/* High-contrast deep navy typography for The Celebrations heading over the mid-blue sky band. */
+.celebrations>.section-heading h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(50px,6.8vw,82px);line-height:1.18;color:#143554;text-shadow:0 1px 12px #eef7fd88}
+.celebrations>.section-heading .eyebrow{color:#1b4162;font-weight:600}
+.celebrations>.section-heading p{color:#1b4162;font-weight:500}
+/* Harmonized Great Vibes & Cormorant Garamond typography across all remaining sections. */
+.countdown>.eyebrow,.moments .eyebrow,.reveal>.eyebrow,.wishes .eyebrow,footer>.eyebrow{font-family:'Cormorant Garamond',Georgia,serif;font-size:12px;font-weight:600;letter-spacing:3.2px}
+.countdown>.eyebrow{color:#1d466a}
+.moments .section-heading h2,.reveal h2,.countdown h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(46px,6.6vw,78px);line-height:1.18;letter-spacing:0;color:#143554;text-shadow:0 1px 10px #ffffff66;text-wrap:balance}
+.moments .section-heading p,.reveal>p,.countdown>p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(19px,2.3vw,23px);color:#1d466a}
+.venue-card .eyebrow{font-family:'Cormorant Garamond',Georgia,serif;font-size:11px;font-weight:600;letter-spacing:3px}
+.venue-card h3{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(44px,7vw,60px);line-height:1.15;color:#1a4365}
+.venue-card h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(24px,4.4vw,32px);line-height:1.25;letter-spacing:.01em;color:#163b5a}
+.venue-card address{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(18px,2.5vw,22px);line-height:1.55}
+.families h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(40px,6.2vw,72px);line-height:1.22;letter-spacing:0;color:#f9f6ee;text-shadow:0 2px 14px #0b243b44;text-wrap:balance}
+.families .family-dedication{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,25px);line-height:1.6;color:#e8f2fa}
+.wishes .ticket-heading h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(38px,5vw,48px);line-height:1.1}
+footer h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(42px,6.5vw,76px);line-height:1.18;letter-spacing:0;max-width:14ch;margin-inline:auto;color:#f9f6ee;text-shadow:0 2px 14px #07192955;text-wrap:balance}
+footer>p{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(19px,2.2vw,23px);line-height:1.6;max-width:34ch;margin-inline:auto}
+footer h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(26px,3.4vw,34px);letter-spacing:.03em;color:#f6efe0}
+/* Compact Warm Ivory & Champagne Gold Glassmorphic RSVP Card */
+.rsvp.rsvp-glass-section{display:block;max-width:560px;width:calc(100% - 28px);margin:4px auto 12px;padding:12px 0 36px;text-align:center}
+.rsvp.rsvp-glass-section>.heading-ornament{width:min(280px,70%);height:auto;margin:0 auto 12px}
+.rsvp-glass{position:relative;padding:24px 24px 20px;border-radius:22px;background:linear-gradient(145deg,rgba(255,250,239,.94),rgba(244,232,207,.88));backdrop-filter:blur(20px) saturate(135%);-webkit-backdrop-filter:blur(20px) saturate(135%);border:1px solid rgba(212,180,122,.72);box-shadow:0 22px 48px rgba(6,20,36,.42),inset 0 1px 1px rgba(255,255,255,.88),inset 0 -1px 2px rgba(176,144,88,.22);color:#3a2a1d;text-align:left}
+.rsvp-glass:before{content:'';position:absolute;inset:7px;border:1px solid rgba(182,148,90,.36);border-radius:16px;pointer-events:none}
+.rsvp-glass-header{text-align:center;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(182,148,90,.28)}
+.rsvp-glass-header .eyebrow{font-family:'Cormorant Garamond',Georgia,serif;font-size:11px;font-weight:600;letter-spacing:2.6px;color:#8b6938;margin-bottom:4px}
+.rsvp-glass-header h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(38px,5.2vw,48px);line-height:1.02;color:#5c2d27;margin:0}
+#rsvp-form{position:relative;z-index:1;padding:0;margin:0;border:0;outline:0;background:none}
+#rsvp-form label,#rsvp-form legend{font-family:'Cormorant Garamond',Georgia,serif;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#6f5335;margin-bottom:6px}
+.rsvp-row{display:grid;grid-template-columns:1fr 132px;gap:12px;align-items:end;margin-bottom:12px}
+.rsvp-field{min-width:0}
+#rsvp-form input:not([type=checkbox]):not([type=radio]){width:100%;box-sizing:border-box;height:40px;padding:8px 12px;margin-bottom:0;border-radius:11px;border:1px solid rgba(186,154,98,.44);background:rgba(239,226,201,.72);box-shadow:inset 2px 3px 6px rgba(138,108,62,.16),inset -1px -1px 3px rgba(255,255,255,.78);color:#38281c;font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;line-height:1.3;transition:border-color .2s,box-shadow .2s,background .2s}
+#rsvp-form input::placeholder{color:rgba(111,83,53,.55)}
+#rsvp-form input:not([type=checkbox]):not([type=radio]):focus{outline:none;border-color:#b48a46;background:rgba(255,251,242,.95);box-shadow:inset 2px 3px 6px rgba(138,108,62,.12),0 0 0 3px rgba(180,138,70,.18)}
+.rsvp-side-group,#rsvp-form fieldset{margin:0 0 12px;padding:0;border:0}
+.side-pills{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.side-pill,.event-pill{position:relative;display:block;margin:0;cursor:pointer}
+.side-pill input,.event-pill input{position:absolute;opacity:0;pointer-events:none}
+.side-pill span,.event-pill span{display:flex;align-items:center;justify-content:center;min-height:36px;padding:6px 8px;border-radius:11px;border:1px solid rgba(186,154,98,.44);background:linear-gradient(145deg,rgba(255,252,245,.9),rgba(238,224,196,.74));box-shadow:3px 5px 12px rgba(124,95,52,.14),-2px -2px 6px rgba(255,255,255,.78);color:#4d3822;font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;font-weight:600;letter-spacing:.2px;text-transform:none;text-align:center;white-space:nowrap;transition:all .18s ease}
+.side-pill input:checked+span,.event-pill input:checked+span{border-color:#a87e3c;background:linear-gradient(145deg,#c9a362,#ab8242);box-shadow:inset 1px 2px 5px rgba(84,58,22,.25),0 6px 14px rgba(154,114,52,.28);color:#fffaf0}
+.side-pill input:focus-visible+span,.event-pill input:focus-visible+span{outline:2px solid #8f682f;outline-offset:2px}
+#rsvp-form .stepper{display:flex;align-items:center;width:100%;height:40px;margin-bottom:0;border-radius:11px;border:1px solid rgba(186,154,98,.44);background:rgba(239,226,201,.72);box-shadow:inset 2px 3px 6px rgba(138,108,62,.16),inset -1px -1px 3px rgba(255,255,255,.78);overflow:hidden}
+#rsvp-form .stepper button{width:38px;height:100%;border:0;background:rgba(227,209,174,.55);color:#5c3f22;font-size:18px;transition:background .2s}
+#rsvp-form .stepper button:hover{background:rgba(212,180,122,.45)}
+#rsvp-form .stepper input{height:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;text-align:center;font-family:'Bodoni Moda',Georgia,serif;font-size:18px;color:#38281c}
+#rsvp-form .checks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:2px}
+.rsvp-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.rsvp-actions .rsvp-send{width:100%;padding:11px 12px;border-radius:999px;border:1px solid rgba(168,126,60,.62);background:linear-gradient(145deg,rgba(255,252,245,.94),rgba(236,220,188,.84));box-shadow:3px 6px 14px rgba(112,84,42,.16),inset 0 1px 0 rgba(255,255,255,.92);color:#4d351d;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:500;letter-spacing:1.2px;gap:6px;white-space:nowrap;transition:all .18s ease}
+.rsvp-actions .rsvp-send.is-primary{border-color:#8f682f;background:linear-gradient(135deg,#b88c48,#8c632b);color:#fffaf0;box-shadow:0 8px 20px rgba(102,72,28,.34),inset 0 1px 0 rgba(255,246,222,.45)}
+.rsvp-actions .rsvp-send:hover{transform:translateY(-1px);border-color:#8f682f;background:linear-gradient(135deg,#c49852,#986d31);color:#fffaf0}
+#rsvp-form .form-note{font-family:'Cormorant Garamond',Georgia,serif;font-size:14px;letter-spacing:.2px;text-transform:none;text-align:center;color:#7a5e3f;margin:10px 0 0}
+#rsvp-form #rsvp-status{font-family:'Cormorant Garamond',Georgia,serif;font-size:16px;text-align:center;color:#66342a;margin:8px 0 0;line-height:1.4}
+#rsvp-form #rsvp-status a{color:#5c2d27;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+#rsvp-form #rsvp-status:empty{display:none}
+#rsvp-form #clear{display:block;margin:8px auto 0;color:#7a5e3f;border-bottom-color:rgba(122,94,63,.45);font-size:9px;padding:4px 0}
+@media(max-width:600px){
+  .rsvp.rsvp-glass-section{width:calc(100% - 24px);padding:8px 0 28px}
+  .rsvp-glass{padding:20px 16px 16px;border-radius:18px}
+  .rsvp-glass:before{inset:6px;border-radius:13px}
+  .rsvp-row{grid-template-columns:1fr 112px;gap:8px}
+  #rsvp-form .checks{grid-template-columns:1fr 1fr;gap:8px}
+}
