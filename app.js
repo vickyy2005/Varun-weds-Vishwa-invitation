@@ -177,28 +177,20 @@ function tick(){
 }
 tick();setInterval(tick,1000);
 
-const RSVP_NUMBERS={groom:{label:'Groom Side (Varun)',phone:'917039757439'},bride:{label:'Bride Side (Vishwa)',phone:'918238813417'}};
+const GROOM_RSVP_PHONE='917039757439';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
 const guest=$('#guests'),noteInput=$('#rsvp-note');
 $('#minus').onclick=()=>guest.value=Math.max(1,Number(guest.value||1)-1);
 $('#plus').onclick=()=>guest.value=Math.min(20,Number(guest.value||1)+1);
-const sideInputs=[...document.querySelectorAll('[name=side]')];
-const sendButtons=[...document.querySelectorAll('.rsvp-send')];
-function syncSideHighlight(){
-  const selected=(sideInputs.find(x=>x.checked)?.value)||'groom';
-  sendButtons.forEach(btn=>btn.classList.toggle('is-primary',btn.dataset.target===selected));
-}
-sideInputs.forEach(r=>r.onchange=syncSideHighlight);
 function fillRsvp(){
   const r=store.get('vintage-rsvp');
   if(!r)return;
   if(r.name)$('#name').value=r.name;
   if(r.guests)guest.value=r.guests;
-  if(r.side){const match=sideInputs.find(s=>s.value===r.side);if(match)match.checked=true}
   if(r.note&&noteInput)noteInput.value=r.note;
   $('#rsvp-status').textContent='Your previous response is shown above.';
 }
-fillRsvp();syncSideHighlight();
+fillRsvp();
 $('#rsvp-form').onsubmit=e=>{
   e.preventDefault();
   const name=$('#name').value.trim();
@@ -208,36 +200,28 @@ $('#rsvp-form').onsubmit=e=>{
   }
   const count=Number(guest.value);
   if(!Number.isInteger(count)||count<1||count>20)return;
-  const sideKey=(e.submitter&&e.submitter.dataset.target)||(sideInputs.find(x=>x.checked)?.value)||'groom';
   const note=noteInput?noteInput.value.trim():'';
-  try{store.set('vintage-rsvp',{name,guests:count,side:sideKey,note})}catch{}
-  const guestSide=(sideInputs.find(x=>x.checked)?.value)||sideKey;
+  try{store.set('vintage-rsvp',{name,guests:count,note})}catch{}
   const lines=[
     'Wedding RSVP — Varun & Vishwa',
     '',
     'Guest name: '+name,
-    'Family side: '+RSVP_NUMBERS[guestSide].label,
     'Number of guests: '+count
   ];
   const venue=$('#venue');
   if(venue)lines.push('Venue: '+venue.querySelector('h4').textContent.trim()+', '+venue.querySelector('address').textContent.trim().replace(/\s+/g,' '));
   if(note)lines.push('','Note: '+note);
-  const encoded=encodeURIComponent(lines.join('\n'));
-  const groomUrl=`https://wa.me/${RSVP_NUMBERS.groom.phone}?text=${encoded}`;
-  const brideUrl=`https://wa.me/${RSVP_NUMBERS.bride.phone}?text=${encoded}`;
-  const primaryUrl=sideKey==='bride'?brideUrl:groomUrl;
+  const url=`https://wa.me/${GROOM_RSVP_PHONE}?text=${encodeURIComponent(lines.join('\n'))}`;
   const status=$('#rsvp-status');
-  status.replaceChildren(document.createTextNode(`Opening WhatsApp for ${RSVP_NUMBERS[sideKey].label}… `));
-  const aGroom=document.createElement('a');aGroom.href=groomUrl;aGroom.target='_blank';aGroom.rel='noopener';aGroom.textContent='Groom Side';
-  const aBride=document.createElement('a');aBride.href=brideUrl;aBride.target='_blank';aBride.rel='noopener';aBride.textContent='Bride Side';
-  status.append(aGroom,document.createTextNode(' · '),aBride);
+  status.replaceChildren(document.createTextNode('Tap Send in WhatsApp to deliver your RSVP. '));
+  const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.textContent='Open WhatsApp';
+  status.append(link);
   celebratePetals();
-  window.open(primaryUrl,'_blank','noopener');
+  window.open(url,'_blank','noopener');
 };
 $('#clear').onclick=()=>{
   try{localStorage.removeItem('vintage-rsvp')}catch{}
   $('#rsvp-form').reset();
-  syncSideHighlight();
   $('#rsvp-status').textContent='Response cleared.';
 };
 

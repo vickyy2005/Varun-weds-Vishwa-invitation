@@ -203,7 +203,7 @@ footer h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-si
 #rsvp-form .stepper button:hover{background:rgba(212,180,122,.45)}
 #rsvp-form .stepper input{height:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;text-align:center;font-family:'Bodoni Moda',Georgia,serif;font-size:18px;color:#38281c}
 #rsvp-form .checks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:2px}
-.rsvp-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.rsvp-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
 .rsvp-actions .rsvp-send{width:100%;padding:11px 12px;border-radius:999px;border:1px solid rgba(168,126,60,.62);background:linear-gradient(145deg,rgba(255,252,245,.94),rgba(236,220,188,.84));box-shadow:3px 6px 14px rgba(112,84,42,.16),inset 0 1px 0 rgba(255,255,255,.92);color:#4d351d;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:500;letter-spacing:1.2px;gap:6px;white-space:nowrap;transition:all .18s ease}
 .rsvp-actions .rsvp-send.is-primary{border-color:#8f682f;background:linear-gradient(135deg,#b88c48,#8c632b);color:#fffaf0;box-shadow:0 8px 20px rgba(102,72,28,.34),inset 0 1px 0 rgba(255,246,222,.45)}
 .rsvp-actions .rsvp-send:hover{transform:translateY(-1px);border-color:#8f682f;background:linear-gradient(135deg,#c49852,#986d31);color:#fffaf0}
