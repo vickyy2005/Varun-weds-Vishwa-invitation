@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s);document.body.classList.add('locked');
 const audio=$('#audio');
-// Preserve the full uploaded recording; start and loop at the requested 1:06.
-const MUSIC_START=66;
+// Start and loop the background flute cover from the beginning.
+const MUSIC_START=0;
 audio.addEventListener('loadedmetadata',()=>{if(audio.currentTime<MUSIC_START)audio.currentTime=MUSIC_START});
 audio.addEventListener('ended',()=>{audio.currentTime=MUSIC_START;playMusic()});
 const musicButton = $('#music');
