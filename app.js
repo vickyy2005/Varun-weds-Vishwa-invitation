@@ -30,7 +30,7 @@ function openGate(){$('#gate').classList.add('closed');$('#gate').inert=true;$('
 // opening-film.js (window.heroFilm) hands the opening film over to the hero film and keeps scrolling locked until the hero film ends.
 $('#begin').onclick=()=>{if(window.heroFilm)window.heroFilm.start(openGate);else{openGate();document.body.classList.remove('locked')}playMusic();};
 musicButton.onclick = () => { if (audio.paused || audio.ended) playMusic(); else if (audio.muted || audio.volume === 0) { audio.muted = false; audio.volume = 1; } else audio.pause(); };
-const captions=['A promise to keep, a lifetime to share.','The day our greatest adventure began.','Love in full bloom','The best team','Exploring together, always','Falling for you, every single day.','The day she said yes','Where the earth meets the sky, you and I','Locked in'];let photo=0;
+const captions=['The day our adventure began.','Lost in love','The best team','Lost in Love','A promise to keep, a lifetime to share','Seeking inspiration from the OG (Shiv-Shakti)','From airport hugs to wedding vows, our forever is just around the corner.','Falling for you every single day','The day she said yes'];let photo=0;
 // Persistent prints keep their identity, tilt and dimensions throughout a slide.
 const track=$('.gallery-track'),mobileGallery=matchMedia('(max-width:600px)');
 let position=3,sliding=false,galleryAnimation=null;
@@ -46,7 +46,7 @@ function gallery(){
     const i=(index-3+9)%9,b=document.createElement('button');
     b.className='photo';b.dataset.photo=String(i);b.style.setProperty('--print-tilt',`${[-1.3,.8,-.5,1.1,-.8,.5,-1,.7,-.4][i]}deg`);
     b.setAttribute('aria-label',`Open photograph ${i+1}: ${captions[i]}`);
-    const img=new Image();img.src=`assets/our-moment-${i+1}.jpg?v=2`;img.alt=`Varun and Vishwa — ${captions[i]}`;img.draggable=false;img.width=500;img.height=500;
+    const img=new Image();img.src=`assets/our-moment-${i+1}.jpg?v=3`;img.alt=`Varun and Vishwa — ${captions[i]}`;img.draggable=false;img.width=500;img.height=500;
     const caption=document.createElement('span');caption.textContent=captions[i];b.append(img,caption);
     b.onclick=()=>{$('#lightbox img').src=img.src;$('#lightbox img').alt=img.alt;$('#lightbox-caption').textContent=caption.textContent;$('#lightbox').showModal()};track.append(b);
   }

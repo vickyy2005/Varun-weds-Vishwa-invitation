@@ -112,13 +112,13 @@ footer .studio-credit small{font-size:10px}
 @media(prefers-reduced-motion:reduce){#film-scroll{transition:none}}
 #music .music-note{font-style:normal}#music .music-muted{vertical-align:-.13em}
 /* Frame Varun & Vishwa portrait photos so heads and faces stay centered in the square Polaroids. */
-.gallery .photo[data-photo="0"] img{object-position:center 15%}
-.gallery .photo[data-photo="1"] img{object-position:center 25%}
-.gallery .photo[data-photo="2"] img{object-position:center 38%}
-.gallery .photo[data-photo="3"] img{object-position:center 35%}
-.gallery .photo[data-photo="5"] img{object-position:center 22%}
+.gallery .photo[data-photo="0"] img{object-position:center top}
+.gallery .photo[data-photo="1"] img{object-position:center 15%}
+.gallery .photo[data-photo="2"] img{object-position:center 25%}
+.gallery .photo[data-photo="3"] img{object-position:center 38%}
+.gallery .photo[data-photo="4"] img{object-position:center 35%}
 .gallery .photo[data-photo="6"] img{object-position:center 35%}
-.gallery .photo[data-photo="8"] img{object-position:center top}
+.gallery .photo[data-photo="8"] img{object-position:28% center}
 /* Invitation section typography: Great Vibes script paired with Cormorant Garamond. */
 #invitation{font-family:'Cormorant Garamond',Georgia,serif}
 #invitation .eyebrow{font-family:'Cormorant Garamond',Georgia,serif;font-size:12px;font-weight:600;letter-spacing:3.2px}
@@ -236,4 +236,12 @@ footer h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-si
 @media(max-width:720px){
   #family-dialog{padding:20px 14px 20px}
   .family-cards-grid{grid-template-columns:1fr;gap:18px}
+}
+/* Celebration Card Wrapper & Below-Card Hashtags */
+.event-card-wrap{flex:0 0 calc((100% - 76px) / 3);width:calc((100% - 76px) / 3);display:flex;flex-direction:column;align-items:center}
+.event-card-wrap .event.film-event{flex:none;width:100%;max-width:none;margin-bottom:0}
+.event-hashtag{margin:18px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(17px,2vw,21px);line-height:1.3;letter-spacing:.04em;color:#f7eed9;text-shadow:0 1px 8px #0a203566;text-align:center}
+@media(max-width:700px){
+  .event-card-wrap{flex-basis:100%;width:100%;max-width:420px;margin-bottom:28px}
+  .event-card-wrap:last-child{margin-bottom:0}
 }
