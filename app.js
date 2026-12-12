@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s);document.body.classList.add('locked');
 const audio=$('#audio');
-// Start and loop the background flute cover from the beginning.
-const MUSIC_START=0;
+// Preserve the full uploaded recording; start and loop at the requested 1:06.
+const MUSIC_START=66;
 audio.addEventListener('loadedmetadata',()=>{if(audio.currentTime<MUSIC_START)audio.currentTime=MUSIC_START});
 audio.addEventListener('ended',()=>{audio.currentTime=MUSIC_START;playMusic()});
 const musicButton = $('#music');
@@ -30,7 +30,7 @@ function openGate(){$('#gate').classList.add('closed');$('#gate').inert=true;$('
 // opening-film.js (window.heroFilm) hands the opening film over to the hero film and keeps scrolling locked until the hero film ends.
 $('#begin').onclick=()=>{if(window.heroFilm)window.heroFilm.start(openGate);else{openGate();document.body.classList.remove('locked')}playMusic();};
 musicButton.onclick = () => { if (audio.paused || audio.ended) playMusic(); else if (audio.muted || audio.volume === 0) { audio.muted = false; audio.volume = 1; } else audio.pause(); };
-const captions=['The day our adventure began.','Lost in love','The best team','Lost in Love','A promise to keep, a lifetime to share','Seeking inspiration from the OG (Shiv-Shakti)','From airport hugs to wedding vows, our forever is just around the corner.','Falling for you every single day','The day she said yes'];let photo=0;
+const captions=['The day our adventure began.','Lost in love','The best team','Love in full bloom','A promise to keep, a lifetime to share','Seeking inspiration from the OG (Shiv-Shakti)','From airport hugs to wedding vows, our forever is just around the corner.','Falling for you every single day','The day she said yes'];let photo=0;
 // Persistent prints keep their identity, tilt and dimensions throughout a slide.
 const track=$('.gallery-track'),mobileGallery=matchMedia('(max-width:600px)');
 let position=3,sliding=false,galleryAnimation=null;
